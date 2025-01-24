@@ -18,9 +18,12 @@ in DMS task, choose: _**Migrate existing data and replicate ongoing changes**_
 select schema, table_name for the stream.
 
 
-
+Run the below code on any EC2 machine which will show real time data coming to the kinesis stream. only 10 records will be shown as of now.
 Code : https://github.com/puneet3663/AWS/blob/main/reading_from_kinesis.py
 
+_**You can process Kinesis data stream using Glue as well**_
+
+<img width="461" alt="image" src="https://github.com/user-attachments/assets/6b10ff4d-7f10-485e-a8c0-d7c49beece6a" />
 
 
 
