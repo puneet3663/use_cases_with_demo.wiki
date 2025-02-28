@@ -13,10 +13,6 @@ This is how the data lake looks like:-
 
 ---
 
-<img width="377" alt="image" src="https://github.com/user-attachments/assets/e2441688-b066-4d77-8808-402f67fd4270" />
-
----
-
 <img width="497" alt="image" src="https://github.com/user-attachments/assets/a57347be-5f2e-4a8c-a118-0093f88ef926" />
 
 ---
